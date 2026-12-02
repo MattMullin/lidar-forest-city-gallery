@@ -1,0 +1,37 @@
+{
+  "source": "https://usgs-lidar-public.s3.us-west-2.amazonaws.com/CA_FEMA_Z4_B2_2018/ept.json",
+  "source_project": "CA_FEMA_Z4_B2_2018",
+  "source_collection": "2018 FEMA Region 9, California, Zone 4 Block 2",
+  "source_collection_period": "2018",
+  "center_epsg3310": [
+    -160300.0,
+    -194583.0
+  ],
+  "center_lon_lat": [
+    -121.78623554221147,
+    36.252197085230016
+  ],
+  "bounds_epsg3310": [
+    -160800.0,
+    -195083.0,
+    -159800.0,
+    -194083.0
+  ],
+  "output_crs": "EPSG:3857",
+  "output_file": "big_sur_2018_1000m.laz",
+  "ept_nodes_read": 243,
+  "hierarchy_pages_read": 2,
+  "source_points_in_nodes": 10830436,
+  "clipped_points": 7783554,
+  "classification_counts": {
+    "1": 6479144,
+    "2": 1300192,
+    "7": 2510,
+    "17": 1707,
+    "18": 1
+  },
+  "z_range_m": [
+    -98.52999999999997,
+    336.15
+  ]
+}

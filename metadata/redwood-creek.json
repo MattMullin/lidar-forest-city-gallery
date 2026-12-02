@@ -1,0 +1,38 @@
+{
+  "source": "https://usgs-lidar-public.s3.us-west-2.amazonaws.com/CA_NorthernCA_5_B22/ept.json",
+  "source_project": "CA_NorthernCA_5_B22",
+  "source_collection": "USGS 3DEP Northern California B22, work unit 300466",
+  "source_collection_period": "2022-09-11 to 2022-11-03",
+  "center_epsg3310": [
+    -336915.0,
+    373415.0
+  ],
+  "center_lon_lat": [
+    -124.02092467327692,
+    41.31330388136181
+  ],
+  "bounds_epsg3310": [
+    -337415.0,
+    372915.0,
+    -336415.0,
+    373915.0
+  ],
+  "output_crs": "EPSG:3857",
+  "output_file": "redwood_creek_2022_1000m.laz",
+  "ept_nodes_read": 1535,
+  "hierarchy_pages_read": 7,
+  "source_points_in_nodes": 75766459,
+  "clipped_points": 61869214,
+  "classification_counts": {
+    "1": 60589172,
+    "2": 1267970,
+    "7": 2028,
+    "18": 10044
+  },
+  "z_range_m": [
+    64.44000000000005,
+    479.6600000000001
+  ],
+  "sensor_model": "RIEGL VQ-1560 II-S",
+  "sensor_metadata": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/metadata/CA_NorthernCA_B22/CA_NorthernCA_5_B22/reports/vendor_provided_xml/CA_NorthernCA_B22_WU300466_ClassifiedPointCloud.xml"
+}

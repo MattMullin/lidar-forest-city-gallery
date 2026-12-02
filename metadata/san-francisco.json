@@ -1,0 +1,37 @@
+{
+  "source": "https://usgs-lidar-public.s3.us-west-2.amazonaws.com/CA_SanFrancisco_1_B23/ept.json",
+  "source_project": "CA_SanFrancisco_1_B23",
+  "source_collection": "USGS 3DEP CA San Francisco 1 B23",
+  "source_collection_period": "2023",
+  "center_epsg3310": [
+    -210778.0,
+    -22524.0
+  ],
+  "center_lon_lat": [
+    -122.39697184972324,
+    37.789781615734924
+  ],
+  "bounds_epsg3310": [
+    -210978.0,
+    -22724.0,
+    -210578.0,
+    -22324.0
+  ],
+  "output_crs": "EPSG:3857",
+  "output_file": "san_francisco_2023_400m.laz",
+  "ept_nodes_read": 802,
+  "hierarchy_pages_read": 8,
+  "source_points_in_nodes": 31825879,
+  "clipped_points": 25686232,
+  "classification_counts": {
+    "1": 20130061,
+    "2": 5105971,
+    "7": 191450,
+    "17": 51069,
+    "18": 207681
+  },
+  "z_range_m": [
+    -129.76999999999998,
+    357.43
+  ]
+}
